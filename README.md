@@ -1,3 +1,8 @@
+<!--
+![](https://komarev.com/ghpvc/?username=Mikk155&color=blueviolet)
+---
+-->
+
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=C%23+Best+language+of+the+galaxy.;C%2B%2B+Second+best+language+of+the+galaxy.;I+like+python+too.)](https://git.io/typing-svg)
 
 ---
